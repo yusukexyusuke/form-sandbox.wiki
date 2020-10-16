@@ -46,6 +46,12 @@
 	  # grep関連
 	clear = "!f () { git checkout $1; git branch --merged|egrep -v '\\*|develop|master'|xargs git branch -d; };f"
 ```
+上記をコピーして
+```
+$ vim ~/.gitconfig
+```
+にて追記する。
+
 # vimでうまくペースト出来ない場合
 `:`を押しコマンドモードにして、
 ```

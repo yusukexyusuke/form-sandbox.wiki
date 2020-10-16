@@ -19,5 +19,5 @@ AWS Cloud9 では、Cloud9 経由で作成された Amazon EC2 インスタン�
 ```
 [引用](https://aws.amazon.com/jp/cloud9/faqs/)
 
-# 料金が想定上にかからないようにチェックする方法
+## 料金が想定上にかからないようにチェックする方法
 [[AWS]CloudWatchで料金アラートを設定](https://qiita.com/kono-hiroki/items/18eabffd3edd325d4924)

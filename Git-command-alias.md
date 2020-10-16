@@ -1,8 +1,4 @@
-vimでうまくペースト出来ない場合
-```
-:set paste
-```
-## 便利なaliasコマンド
+# 便利なaliasコマンド
 ```
 [alias]
 	p = !git push origin `git rev-parse --abbrev-ref HEAD`
@@ -49,5 +45,12 @@ vimでうまくペースト出来ない場合
 	add-unmerged = "!f() { git ls-files --unmerged | cut -f2 | sort -u ; }; git add `f`"
 	  # grep関連
 	clear = "!f () { git checkout $1; git branch --merged|egrep -v '\\*|develop|master'|xargs git branch -d; };f"
-
 ```
+# vimでうまくペースト出来ない場合
+`:`を押しコマンドモードにして、
+```
+:set paste
+```
+と入力してEnter。
+その後`i`を教えてインサードモードになって、
+`Cmd + v`で貼り付けする。
